@@ -3,160 +3,190 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Capt. Eagle: A Senior AI Software Engineer</title>
-    <script src="https://tailwindcss.com"></script>
+    <title>Senior AI Systems Engineer | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
-        html { scroll-behavior: smooth; }
-        .hero-gradient {
-            background: radial-gradient(circle at 50% 50%, #1e1b4b 0%, #09090b 100%);
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .theme-toggle {
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+        .dark {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        .dark .card {
+            background-color: #1e293b;
+            border-color: #334155;
+        }
+        .dark .text-muted {
+            color: #94a3b8;
+        }
+        .light {
+            background-color: #ffffff;
+            color: #1e293b;
+        }
+        .light .card {
+            background-color: #f1f5f9;
+            border-color: #e2e8f0;
+        }
+        .light .text-muted {
+            color: #64748b;
+        }
+        .glass-nav {
+            backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .dark .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
         }
     </style>
 </head>
-<body class="bg-zinc-950 text-zinc-50 font-sans antialiased selection:bg-indigo-500 selection:text-white">
-
+<body class="light">
     <!-- Navigation -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="font-mono text-lg font-bold tracking-tight text-indigo-400">&lt;AI_SWE /&gt;</a>
-            <div class="flex gap-8 text-sm font-medium text-zinc-400">
-                <a href="#about" class="hover:text-zinc-50 transition-colors">About</a>
-                <a href="#projects" class="hover:text-zinc-50 transition-colors">Projects</a>
-                <a href="#stack" class="hover:text-zinc-50 transition-colors">Stack</a>
-                <a href="#contact" class="hover:text-zinc-50 transition-colors">Contact</a>
-            </div>
+    <nav class="fixed w-full z-10 glass-nav border-b transition-colors duration-300">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-sm font-semibold tracking-widest uppercase">Portfolio</span>
+            <button id="theme-toggle" class="theme-toggle hover:bg-gray-200 dark:hover:bg-gray-700">
+                <svg id="sun-icon" class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464l-.707-.707a1 1 0 00-1.414 1.414l.707.707a1 1 0 001.414-1.414zm2.12 10.607a1 1 0 010-1.414l.706-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z"></path></svg>
+                <svg id="moon-icon" class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="hero-gradient min-h-screen flex items-center pt-16 border-b border-zinc-900">
-        <div class="max-w-4xl mx-auto px-6 text-center py-20">
-            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 mb-6">
-                <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
-                Now Building AI Systems
-            </span>
-            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-                Software Engineer building the future of <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Artificial Intelligence</span>
+    <main class="max-w-4xl mx-auto px-6 pt-32 pb-20">
+        <!-- Hero Section -->
+        <header class="mb-20">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Architecting the Future of Agentic Intelligence
             </h1>
-            <p class="text-lg sm:text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-                Bridging the gap between 15 years of robust backend systems architecture and cutting-edge machine learning innovation.
+            <p class="text-xl md:text-2xl font-light text-muted max-w-2xl leading-relaxed">
+                Specializing in Hybrid RAG, Multi-Agent Orchestration, and Memory-Efficient LLM Optimization.
             </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg transition-all shadow-lg shadow-indigo-600/20 text-center">
-                    Let's build together
-                </a>
-                <a href="#projects" class="w-full sm:w-auto px-8 py-4 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 font-medium rounded-lg transition-all text-center">
-                    View my work
-                </a>
-            </div>
-        </div>
-    </header>
+        </header>
 
-    <!-- About Section -->
-    <section id="about" class="py-24 max-w-5xl mx-auto px-6 border-b border-zinc-900">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-baseline">
-            <h2 class="text-xs uppercase tracking-widest text-indigo-400 font-mono font-bold">01 // Evolution</h2>
-            <div class="md:col-span-2 space-y-6 text-zinc-400 text-lg leading-relaxed">
-                <p>
-                    I spent over a decade architecting high-throughput distributed systems, optimizing databases, and scaling cloud infrastructure. As software shifted, I evolved. 
-                </p>
-                <p>
-                    Today, I leverage that deep engineering foundation to deploy, optimize, and scale production-ready machine learning models. I don't just build wrappers; I design resilient AI infrastructure.
+        <!-- Summary -->
+        <section class="mb-24">
+            <div class="card p-8 border rounded-2xl transition-all duration-300">
+                <h2 class="text-3xl font-bold mb-6">Professional Summary</h2>
+                <p class="text-lg leading-relaxed text-muted">
+                    Senior AI Engineer focused on bridging the gap between raw Large Language Models and production-grade intelligent systems. I specialize in building Hybrid RAG architectures that combine the semantic power of Vector Databases with the deterministic structure of Knowledge Graphs. My work centers on creating Agentic AI frameworks that execute complex, multi-step workflows with precision.
                 </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-24 max-w-5xl mx-auto px-6 border-b border-zinc-900">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
-            <h2 class="text-xs uppercase tracking-widest text-purple-400 font-mono font-bold">02 // Selected AI Work</h2>
-            <div class="md:col-span-2">
-                <p class="text-zinc-400 text-lg">Real-world applications focusing on inference speed, system accuracy, and reliable agentic workflows.</p>
-            </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <!-- Project 1 -->
-            <div class="p-8 bg-zinc-900/40 rounded-xl border border-zinc-800/80 hover:border-zinc-700 transition-all flex flex-col justify-between">
-                <div>
-                    <h3 class="text-xl font-bold text-white mb-3">LLM-Powered Predictive Analytics</h3>
-                    <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
-                        Optimized inference execution speed by 30% using custom vector embeddings. Integrated a highly scalable retrieval pipeline with a production enterprise system.
-                    </p>
-                </div>
-                <div class="flex gap-2 flex-wrap">
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">LlamaIndex</span>
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">Pinecone</span>
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">Python</span>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="p-8 bg-zinc-900/40 rounded-xl border border-zinc-800/80 hover:border-zinc-700 transition-all flex flex-col justify-between">
-                <div>
-                    <h3 class="text-xl font-bold text-white mb-3">Autonomous Agent Systems</h3>
-                    <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
-                        Built self-correcting software development agents utilizing advanced retrieval-augmented generation (RAG) loops. Reduced error rates in automated multi-step pipelines.
-                    </p>
-                </div>
-                <div class="flex gap-2 flex-wrap">
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">LangChain</span>
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">PyTorch</span>
-                    <span class="px-2.5 py-1 text-xs font-mono rounded bg-zinc-800 text-zinc-300">FastAPI</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Tech Stack Section -->
-    <section id="stack" class="py-24 max-w-5xl mx-auto px-6 border-b border-zinc-900">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-            <h2 class="text-xs uppercase tracking-widest text-pink-400 font-mono font-bold">03 // Technical Stack</h2>
-            <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-8">
-                <div>
-                    <h4 class="text-xs font-mono text-zinc-500 uppercase tracking-wider mb-4">AI & ML Toolkit</h4>
-                    <ul class="space-y-2 text-zinc-300 text-sm">
-                        <li>PyTorch / TensorFlow</li>
-                        <li>LangChain / LlamaIndex</li>
-                        <li>Hugging Face ecosystem</li>
-                        <li>Vector search algorithms</li>
+        <!-- Expertise Grid -->
+        <section class="mb-24">
+            <h2 class="text-4xl font-bold mb-12 text-center">Core Expertise</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Card 1 -->
+                <div class="card p-8 border rounded-2xl">
+                    <h3 class="text-2xl font-bold mb-4">Agentic AI & Orchestration</h3>
+                    <ul class="space-y-4 text-muted">
+                        <li>Designing collaborative agent frameworks using LangGraph and CrewAI.</li>
+                        <li>Building robust control planes for complex AI workflows and state management.</li>
+                        <li>Implementing sophisticated tool-selection logic for seamless API integration.</li>
                     </ul>
                 </div>
-                <div>
-                    <h4 class="text-xs font-mono text-zinc-500 uppercase tracking-wider mb-4">Core Engineering</h4>
-                    <ul class="space-y-2 text-zinc-300 text-sm">
-                        <li>Python / Rust</li>
-                        <li>TypeScript / Node.js</li>
-                        <li>Go / Distributed Systems</li>
-                        <li>REST & gRPC APIs</li>
+                <!-- Card 2 -->
+                <div class="card p-8 border rounded-2xl">
+                    <h3 class="text-2xl font-bold mb-4">Advanced RAG & Hybrid Search</h3>
+                    <ul class="space-y-4 text-muted">
+                        <li>Architecting solutions that unify Knowledge Graphs and Vector Search.</li>
+                        <li>Utilizing state-of-the-art NLP for query expansion and re-ranking.</li>
+                        <li>Developing end-to-end RAG pipelines for enterprise scalability.</li>
                     </ul>
                 </div>
-                <div>
-                    <h4 class="text-xs font-mono text-zinc-500 uppercase tracking-wider mb-4">Data & Cloud</h4>
-                    <ul class="space-y-2 text-zinc-300 text-sm">
-                        <li>AWS / Kubernetes</li>
-                        <li>Pinecone / Milvus / Qdrant</li>
-                        <li>PostgreSQL / Redis</li>
-                        <li>Docker / CI/CD Pipelines</li>
+                <!-- Card 3 -->
+                <div class="card p-8 border rounded-2xl md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Memory Efficiency & LLM Optimization</h3>
+                    <ul class="grid md:grid-cols-2 gap-4 text-muted">
+                        <li>Researching algorithms to reduce memory footprint of RAG processing.</li>
+                        <li>Fine-tuning models specifically for RAG-awareness and noise reduction.</li>
+                        <li>Optimizing inference pipelines for high-throughput, low-latency responses.</li>
+                        <li>Training specialized heads for massive context window management.</li>
                     </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 max-w-5xl mx-auto px-6 text-center">
-        <h2 class="text-3xl font-bold text-white mb-4">Start a Project</h2>
-        <p class="text-zinc-400 max-w-md mx-auto mb-8 text-sm leading-relaxed">
-            Looking for architectural oversight, custom ML pipelines, or specialized engineering talent? Drop a message.
-        </p>
-        <div class="flex justify-center gap-6 mb-12">
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors text-sm font-medium">LinkedIn</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors text-sm font-medium">GitHub</a>
-            <a href="mailto:your.email@example.com" class="text-indigo-400 hover:text-indigo-300 transition-colors text-sm font-medium">your.email@example.com</a>
-        </div>
-        <p class="text-xs text-zinc-600 font-mono">&copy; 2026. Built with focus.</p>
-    </section>
+        <!-- Research Section -->
+        <section class="mb-24">
+            <h2 class="text-4xl font-bold mb-12">Current Research</h2>
+            <div class="space-y-12">
+                <div class="border-l-4 border-blue-500 pl-6">
+                    <h3 class="text-2xl font-bold mb-2">Global AI Pipeline Standard</h3>
+                    <p class="text-muted text-lg">Creating an open-source framework to standardize RAG and Agentic data flows across the ecosystem.</p>
+                </div>
+                <div class="border-l-4 border-indigo-500 pl-6">
+                    <h3 class="text-2xl font-bold mb-2">Memory-Efficient RAG</h3>
+                    <p class="text-muted text-lg">Training specialized heads within LLMs to handle massive context windows without linear memory growth.</p>
+                </div>
+                <div class="border-l-4 border-purple-500 pl-6">
+                    <h3 class="text-2xl font-bold mb-2">Knowledge Graph Synthesis</h3>
+                    <p class="text-muted text-lg">Automating Graph creation from unstructured text to enhance Hybrid RAG depth.</p>
+                </div>
+            </div>
+        </section>
 
+        <!-- Footer -->
+        <footer class="border-t pt-12 text-center">
+            <p class="text-sm tracking-widest uppercase mb-4">Let's Connect</p>
+            <div class="flex justify-center space-x-8 text-lg font-semibold">
+                <span class="hover:text-blue-500 cursor-pointer">RAG</span>
+                <span class="hover:text-blue-500 cursor-pointer">Agents</span>
+                <span class="hover:text-blue-500 cursor-pointer">LLMOps</span>
+                <span class="hover:text-blue-500 cursor-pointer">NLP</span>
+            </div>
+            <p class="mt-12 text-xs text-muted">Powered by Hunger to Make the World a Better Place Using AI</p>
+        </footer>
+    </main>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const sunIcon = document.getElementById('sun-icon');
+        const moonIcon = document.getElementById('moon-icon');
+        const body = document.body;
+
+        // Check for saved theme
+        if (localStorage.getItem('theme') === 'dark') {
+            enableDarkMode();
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (body.classList.contains('dark')) {
+                enableLightMode();
+            } else {
+                enableDarkMode();
+            }
+        });
+
+        function enableDarkMode() {
+            body.classList.remove('light');
+            body.classList.add('dark');
+            sunIcon.classList.remove('hidden');
+            moonIcon.classList.add('hidden');
+            localStorage.setItem('theme', 'dark');
+        }
+
+        function enableLightMode() {
+            body.classList.remove('dark');
+            body.classList.add('light');
+            sunIcon.classList.add('hidden');
+            moonIcon.classList.remove('hidden');
+            localStorage.setItem('theme', 'light');
+        }
+    </script>
 </body>
 </html>
